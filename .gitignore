@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swo
+*.swp
+*.mypy_cache
+*.mypy_cache/*
+venv/
+ENV/
+ENV.bak/
+env/
+virtualenv/
